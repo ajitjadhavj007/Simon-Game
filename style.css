@@ -1,0 +1,27 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.btn{
+  margin: 10px;
+  height: 100px;
+  width: 100px;
+  border: 10px solid black;
+}
+.contener{
+  display: flex;
+  justify-content: center;
+}
+.red{
+  background-color: red;
+}
+.yellow{
+  background-color: yellow;
+}
+.green{
+  background-color: green;
+}
+.black{
+  background-color: pink;
+}
